@@ -1,0 +1,22 @@
+# Build artifacts & local runtime caches
+dist/
+build/
+runtime/
+app/
+dsh-home/
+index/*.db
+index/*.db-*
+tmp/
+cache/
+workspace/
+node_modules/
+
+# Secrets & personal credentials
+.env
+.env.*
+*.credentials.yaml
+.credentials.yaml
+*.bak
+*.log
+.DS_Store
+Thumbs.db
