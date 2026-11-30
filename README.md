@@ -6,6 +6,24 @@
   <img src="assets/badge-codex.svg" alt="Codex OpenAI" />
   <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/DeepSeek-Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek Harness" />
+  <img src="https://img.shields.io/badge/Qwen-通义千问-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" />
+  <img src="https://img.shields.io/badge/Kimi-Moonshot-111111?style=for-the-badge&logo=kimi&logoColor=white" alt="Kimi" />
+  <img src="https://img.shields.io/badge/MiniMax-AI-E94E77?style=for-the-badge&logo=minimax&logoColor=white" alt="MiniMax" />
+  <img src="https://img.shields.io/badge/Doubao-ByteDance-3C8CFF?style=for-the-badge&logo=bytedance&logoColor=white" alt="ByteDance" />
+  <img src="https://img.shields.io/badge/ERNIE-Baidu-2932E1?style=for-the-badge&logo=baidu&logoColor=white" alt="Baidu" />
+  <img src="https://img.shields.io/badge/Llama-Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Llama" />
+  <img src="https://img.shields.io/badge/Grok-xAI-000000?style=for-the-badge&logo=x&logoColor=white" alt="xAI Grok" />
+  <img src="https://img.shields.io/badge/Mistral-AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/Perplexity-AI-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity" />
+  <img src="https://img.shields.io/badge/Hugging_Face-Hub-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenRouter-API-6366F1?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter" />
+  <img src="https://img.shields.io/badge/NVIDIA-NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
+  <img src="https://img.shields.io/badge/GitHub-Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Cursor-IDE-1E1E1E?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Windsurf-IDE-09B6A2?style=for-the-badge&logo=windsurf&logoColor=white" alt="Windsurf" />
+  <img src="https://img.shields.io/badge/Ollama-Local-222222?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LM_Studio-Local-4338CA?style=for-the-badge&logo=lmstudio&logoColor=white" alt="LM Studio" />
+  <img src="https://img.shields.io/badge/MCP-Protocol-3B82F6?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 </p>
 
 > 别人带 U 盘是装 PPT、装简历、装 PE 救砖；  
@@ -111,37 +129,6 @@ dsh-portable/
 1. **给随身鱼配一张限额子 API Key**：移动硬盘走南闯北，别把无限额主力 Key 塞进去——万一硬盘丢了，账单可能会比鱼还肥。
 2. **别趁鱼还在冒泡时硬拔 USB**：拔盘前请先关掉黑色控制台窗口，再用 Windows“安全删除硬件”，不然 SQLite 索引库容易呛水。
 3. **关于硬盘速度**：USB 机械硬盘完全能游，只是冷启动前 5–15 秒像刚睡醒的胖鱼，进了 Web UI 就顺滑了；换成高速 NVMe 移动固态 SSD（或固态 U 盘）直接进化成赛博旗鱼，秒开。
-
-## 发布人与全球 AI 生态全家福
-
-**核心发布与协作**：[@caishi490-pixel](https://github.com/caishi490-pixel) × **Gemini** × **Codex (OpenAI)** × **Claude (Anthropic)** × **DeepSeek Harness**
-
-*(顺便把这颗星球上几乎所有能叫上名字的 AI 伙伴都请来合张影——反正 DeepSeek Harness 支持多协议 API 接入，四海之内皆鱼友)*
-
-<p align="left">
-  <a href="https://github.com/caishi490-pixel"><img src="https://img.shields.io/badge/Publisher-caishi490--pixel-181717?style=for-the-badge&logo=github&logoColor=white" alt="caishi490-pixel" /></a>
-  <img src="https://img.shields.io/badge/Gemini-Google-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="assets/badge-codex.svg" alt="Codex OpenAI" />
-  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/DeepSeek-AI-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Qwen-通义千问-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" />
-  <img src="https://img.shields.io/badge/Kimi-Moonshot-111111?style=for-the-badge&logo=kimi&logoColor=white" alt="Kimi" />
-  <img src="https://img.shields.io/badge/MiniMax-AI-E94E77?style=for-the-badge&logo=minimax&logoColor=white" alt="MiniMax" />
-  <img src="https://img.shields.io/badge/Doubao-ByteDance-3C8CFF?style=for-the-badge&logo=bytedance&logoColor=white" alt="ByteDance" />
-  <img src="https://img.shields.io/badge/ERNIE-Baidu-2932E1?style=for-the-badge&logo=baidu&logoColor=white" alt="Baidu" />
-  <img src="https://img.shields.io/badge/Llama-Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Llama" />
-  <img src="https://img.shields.io/badge/Grok-xAI-000000?style=for-the-badge&logo=x&logoColor=white" alt="xAI Grok" />
-  <img src="https://img.shields.io/badge/Mistral-AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI" />
-  <img src="https://img.shields.io/badge/Perplexity-AI-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity" />
-  <img src="https://img.shields.io/badge/Hugging_Face-Hub-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/OpenRouter-API-6366F1?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter" />
-  <img src="https://img.shields.io/badge/NVIDIA-NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
-  <img src="https://img.shields.io/badge/GitHub-Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Cursor-IDE-1E1E1E?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Windsurf-IDE-09B6A2?style=for-the-badge&logo=windsurf&logoColor=white" alt="Windsurf" />
-  <img src="https://img.shields.io/badge/Ollama-Local-222222?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/MCP-Protocol-3B82F6?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-</p>
 
 ## 致谢与许可
 
