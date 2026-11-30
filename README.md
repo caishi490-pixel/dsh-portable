@@ -1,5 +1,13 @@
 # 移动大肥鱼 · DSH-Portable
 
+<p align="left">
+  <a href="https://github.com/caishi490-pixel"><img src="https://img.shields.io/badge/Publisher-caishi490--pixel-181717?style=for-the-badge&logo=github&logoColor=white" alt="Publisher caishi490-pixel" /></a>
+  <img src="https://img.shields.io/badge/Gemini-Google-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="assets/badge-codex.svg" alt="Codex OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/DeepSeek-Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek Harness" />
+</p>
+
 ```text
            ___
      ___.-'   '-.
@@ -117,6 +125,22 @@ powershell -ExecutionPolicy Bypass -File .\scripts\fix-portable-acl.ps1 -Portabl
 2. **别趁鱼还在冒泡时硬扯 USB 线**：拔盘前先关黑色控制台窗口，再点“安全删除硬件”。强拔线等于直接把鱼缸砸地板上，SQLite 索引库当场脑震荡。
 3. **机械盘能游，固态盘起飞**：插在 USB 机械硬盘上冷启动前 5–15 秒，胖鱼需要缓缓翻个身把 26,687 个 `node_modules` 小文件咽下去，进了 Web UI 就丝滑了；换一根高速固态 U 盘 / NVMe SSD，大肥鱼直接进化成涡轮增压赛博旗鱼。
 4. **友情提示**：千万别把 NTFS 移动硬盘直接怼进 iPhone 企图往里拷东西，iPhone 会礼貌地告诉你“只读”，并让你陷入三分钟的人生沉思。*(别问我们怎么知道的。)*
+
+## 联合发布人（本鱼塘幕后全体作案成员）
+
+<p align="left">
+  <a href="https://github.com/caishi490-pixel"><img src="https://img.shields.io/badge/鱼塘主-caishi490--pixel-181717?style=for-the-badge&logo=github&logoColor=white" alt="caishi490-pixel" /></a>
+  <img src="https://img.shields.io/badge/Gemini-现场捞鱼与写桶-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="assets/badge-codex.svg" alt="Codex OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-毒舌架构把关-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/DeepSeek-本鱼本人-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
+</p>
+
+- **鱼塘主**：[@caishi490-pixel](https://github.com/caishi490-pixel)（提出“把大肥鱼塞进移动硬盘”的始作俑者）
+- **Gemini**：全套便携启动器、FTS5 独立索引、现场排雷与搞笑文档执笔
+- **Codex (OpenAI)**：本地开发日常并肩作战与自动化工具链协作伙伴
+- **Claude (Anthropic)**：高冷毒舌的架构审查与工程洁癖督导
+- **DeepSeek Harness**：被装进桶里到处串门、顺便自己报错提醒修 ACL 的大肥鱼本人
 
 ## 致谢与许可
 
